@@ -1,1 +1,1 @@
-* write func `clip_video(video, start, end)` and `video_duration(video)`
+* create structure, core.Audio, core.Video, core.Content
